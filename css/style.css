@@ -1,0 +1,135 @@
+@font-face {
+  font-family: "Ubuntu Sans";
+  src: url("../fonts/UbuntuSans/static/UbuntuSans-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Ubuntu Sans";
+  src: url("../fonts/Ubuntu_Sans/static/UbuntuSans-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Ubuntu Sans";
+  src: url("../fonts/Ubuntu_Sans/static/UbuntuSans-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Ubuntu Sans";
+  src: url("../fonts/Ubuntu_Sans/static/UbuntuSans-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Ubuntu Sans";
+  src: url("../fonts/Ubuntu_Sans/static/UbuntuSans-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.hidden {
+  display: none;
+}
+
+input {
+  outline: none;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+@media screen and (max-width: 1250px) {
+  h1 {
+    padding: 0 10px;
+  }
+}
+
+ol, ul {
+  padding-left: 0;
+}
+
+body {
+  background-color: #fdfefb;
+  color: #2e2b2b;
+  margin-top: 20px;
+  font-family: "Ubuntu Sans", sans-serif;
+  font-size: 16px;
+}
+body .wrap {
+  width: 1200px;
+  margin: 0 auto;
+}
+@media screen and (max-width: 1250px) {
+  body .wrap {
+    width: 100%;
+    font-size: 14px;
+  }
+}
+body .wrap .options {
+  padding: 10px 0;
+  display: flex;
+  justify-content: end;
+}
+body .wrap .options a {
+  display: inline-block;
+  margin-left: 10px;
+}
+body .wrap .hide_edit_column {
+  display: flex;
+  justify-content: end;
+}
+body .wrap .products {
+  width: 100%;
+}
+body .wrap .products .header {
+  display: flex;
+  background-color: #f1f1f1;
+  justify-content: space-between;
+}
+body .wrap .products .header > div {
+  padding: 5px 10px;
+  box-sizing: border-box;
+}
+body .wrap .products .header .name {
+  width: 100%;
+}
+body .wrap .products .header .index {
+  width: 10%;
+}
+body .wrap .products .product {
+  display: flex;
+  background: rgba(230, 240, 43, 0.25);
+  margin-bottom: 2px;
+}
+body .wrap .products .product.bought {
+  background: rgba(16, 233, 99, 0.25);
+}
+body .wrap .products .product > div {
+  padding: 5px 10px;
+  box-sizing: border-box;
+}
+body .wrap .products .product > .index {
+  min-width: 3%;
+}
+body .wrap .products .product .name {
+  width: 100%;
+}
+body .wrap .products .add_product {
+  display: inline-block;
+  margin-top: 10px;
+}
+
+.modal textarea {
+  width: 100%;
+  resize: none;
+  height: 200px;
+  border: 1px solid rgb(222, 226, 230);
+  box-sizing: border-box;
+  padding: 5px;
+}/*# sourceMappingURL=style.css.map */
